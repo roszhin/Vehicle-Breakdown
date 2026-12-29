@@ -1,0 +1,49 @@
+👨‍💼 Admin  password :123456(common for all)
+
+Username: admin
+
+Email: admin@example.com
+
+👤 Users
+
+johndoe1 → john.doe1@example.com
+
+janesmith2 → jane.smith2@example.com
+
+michaelbrown3 → michael.b3@example.com
+
+emilydavis4 → emily.d4@example.com
+
+davidwilson5 → david.w5@example.com
+
+sarahmoore6 → sarah.m6@example.com
+
+christaylor7 → chris.t7@example.com
+
+amandaand8 → amanda.a8@example.com
+
+joshuathomas9 → joshua.t9@example.com
+
+oliviajack10 → olivia.j10@example.com
+
+🔧 Mechanics
+
+tomharris1 → tom.h1@mech.com
+
+lisaroberts2 → lisa.r2@mech.com
+
+marklewis3 → mark.l3@mech.com
+
+karenwalker4 → karen.w4@mech.com
+
+stevenhall5 → steven.h5@mech.com
+
+nancyyoung6 → nancy.y6@mech.com
+
+paulking7 → paul.k7@mech.com
+
+laurawright8 → laura.w8@mech.com
+
+kevinlopez9 → kevin.l9@mech.com
+
+rachelhill10 → rachel.h10@mech.com
